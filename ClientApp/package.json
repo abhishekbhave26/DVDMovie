@@ -14,7 +14,7 @@
   "dependencies": {
     "@angular-devkit/build-angular": "^0.6.0",
     "@angular/animations": "6.1.10",
-    "@angular/common": "6.1.10",
+    "@angular/common": "20.3.34",
     "@angular/compiler": "6.1.10",
     "@angular/core": "6.1.10",
     "@angular/forms": "6.1.10",
